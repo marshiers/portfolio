@@ -1,0 +1,43 @@
+nav {
+    width: 100%;
+    height: 10vh;
+    padding-inline: 12vw;
+    box-sizing: border-box;
+    z-index: 1;
+    position: fixed;
+    top: 0;
+    
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    background-color: transparent;
+    transition: background-color 0.2s ease;
+}
+
+nav.with-background {
+    background-color: var(--base);
+}
+
+nav > .clock {
+    font-size: 0.7rem;
+    display: flex;
+    justify-content: flex-start;
+    white-space: nowrap;
+}
+
+nav > .branding {
+    white-space: nowrap;
+}
+
+nav > .right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+nav > .right > .focus {
+    color: var(--text);
+    text-decoration: none;
+}

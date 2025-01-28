@@ -1,0 +1,60 @@
+/* Card.css */
+.card {
+    height: 100%;
+    background-color: var(--elevation);
+    padding: 3vh 2vw;
+
+    display: grid; 
+    grid-auto-columns: 1fr; 
+    grid-template-columns: 1fr 1fr; 
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: 
+        "card-title arrow-wrapper"
+        "card-description card-description"
+        "card-tags card-tags";
+    gap: 1.5rem;
+}
+
+.arrow-wrapper {
+    grid-area: arrow-wrapper;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start; /* Align to top to match title */
+}
+
+.arrow {
+    transform: rotate(0deg) scale(1.5); /* Scale up to compensate for padding */
+    width: 3rem;
+    height: 3rem;
+    stroke-width: 3; /* Make the lines a bit thinner to match the visual weight */
+}
+
+/* Override Lucide's default SVG styles */
+.arrow path {
+    vector-effect: non-scaling-stroke; /* Maintain stroke width when scaling */
+}
+
+.card-title {
+    grid-area: card-title;
+    color: var(--text);
+    font-size: 3rem;
+    margin: 0; /* Ensure consistent alignment */
+}
+
+.card-description {
+    grid-area: card-description;
+    color: var(--muted-text);
+    font-size: 1.25rem;
+}
+
+.card-tags {
+    grid-area: card-tags;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1.25rem;
+}
+
+.card-tag {
+    color: var(--subtle-text);
+    font-size: 1.25rem;
+}

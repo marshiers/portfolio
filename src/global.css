@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+    --base: #121318;
+    --elevation: #282929;
+    --text: #f5f1e9;
+    --muted-text: #a1a1a1;
+    --subtle-text: #686868;
+}
+
+* {
+    /* Set default box model for all elements */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* Set default font styles for all elements */
+    font-family: "Instrument Sans", "Inter", "Helvetica", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-variation-settings:
+        "wdth" 100;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smooth: never;
+        
+}
+
+body {
+    /* Ensure the body spans the full viewport height and width */
+    height: 100vh;
+    width: 100vw;
+
+    /* Set consistent side padding for all pages */
+    padding-inline: 12vw;
+
+    /* Set the default background and text colours */
+    background-color: var(--base);
+    color: var(--text);
+}
+
+section {
+    /* Making sure every page is the full height of the viewport */
+    height: 100vh;
+
+    /* Provide adequate gap between pages */
+    /* padding-block: 12vh; */
+}
+
+h1 {
+    /* Style first-level headings for consistent branding */
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-size: 2.5rem;
+}
+
+.italic {
+    /* Create a clean way to italicise text */
+    font-style: italic;
+}
+
+.muted {
+    /* Style second-level text */
+    color: var(--muted-text);
+}
+
+.subtle {
+    /* Style third-level text */
+    color: var(--subtle-text);
+}
+
+a {
+    /* Recolour links and remove underline */
+    color: var(--muted-text);
+    text-decoration: none;
+}
+
+span {
+    /* Prevent fonts from reverting to the default in span tags */
+    font-family: inherit;
+}
+
+img {
+    /* Make sure images don't overflow their boxes */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    /* Add a grayscale filter for aesthetics */
+    filter: grayscale(100%);   
+}

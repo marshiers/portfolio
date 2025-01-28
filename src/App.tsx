@@ -1,21 +1,30 @@
-import {} from 'react'
-import './App.css'
-import Hero from './pages/main/Hero'
-import Work from './pages/main/Work'
-import About from './pages/main/About'
-import Contact from './pages/main/Contact'
+// Components
+import NavBar from "./components/NavBar/NavBar"
+import Hero from "./pages/Hero/Hero"
+import Work from "./pages/Work/Work"
+import About from "./pages/About/About"
+import Contact from "./pages/Contact/Contact"
+import Footer from "./components/Footer/Footer"
+import Lenis from "lenis"
+// import BackgroundGradient from "./components/BackgroundGradient/BackgroundGradient"
 
+// Styles
+import "./global.css"
 
-function App() {
+// Assets
 
-  return (
-    <>
-      <Hero />
-      <Work />
-      <About />
-      <Contact />
-    </>
-  )
+export default function App() {
+
+    return (
+        <>
+            {/* <NavBar /> */}
+            <main>
+                <Hero />
+                <Work />
+                <About />
+                <Contact />
+            </main>
+            {/* <Footer /> */}
+        </>
+    )
 }
-
-export default App
