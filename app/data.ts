@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
     name: 'ADD-ML',
     description:
       'Automative metallurgy defect sensing using computer vision.',
-    link: 'https://github.com/ADD-ML',
+    link: 'https://github.com/marshiers/ADD-ML',
     video:
       '',
     id: 'project1',
